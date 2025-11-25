@@ -1,0 +1,98 @@
+ body {
+    font-family: Arial, sans-serif;
+    background: #e6e6e6;
+    margin: 0;
+    padding: 0;
+}
+
+.page {
+    width: 750px;
+    margin: 25px auto;
+    background: white;
+    padding: 25px 40px;
+    border: 1px solid #ccc;
+}
+
+h1 {
+    margin-top: 0;
+    text-align: center;
+    font-size: 32px;
+}
+
+.intro {
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    line-height: 1.5em;
+}
+
+.free-events {
+    width: 60%;
+    margin: 0 auto 25px auto;
+    background: #fafafa;
+    padding: 15px;
+    border: 1px solid #ddd;
+}
+
+.free-events li {
+    margin: 5px 0;
+}
+
+h2 {
+    margin-top: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table, th, td {
+    border: 1px solid #999;
+}
+
+th {
+    background: #f2f2f2;
+    padding: 12px;
+    font-weight: bold;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    line-height: 1.4em;
+}
+
+.regform {
+    width: 60%;
+    margin: 25px auto;
+    background: #fafafa;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+input[type="text"],
+input[type="email"],
+select {
+    width: 90%;
+    padding: 7px;
+    border: 1px solid #aaa;
+}
+
+.radio-row {
+    margin-top: 5px;
+}
+
+button {
+    padding: 10px 20px;
+    background: #4285f4;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #326cd1;
+}
